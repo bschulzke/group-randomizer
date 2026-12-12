@@ -1,0 +1,14 @@
+{
+  "tests": {
+    "command": "npm ci && npx vitest run --reporter=junit --outputFile=\"$PROOF_FIRST_JUNIT\""
+  },
+  "protectedPaths": [
+    ".github/",
+    ".claude/",
+    "CLAUDE.md",
+    "AGENTS.md"
+  ],
+  "approvers": [
+    "ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIIaP4ZiW+bN7+4C0fdo1wu7RTURMbuU2gG/mJfCPB+rJ benschulzke@gmail.com"
+  ]
+}
